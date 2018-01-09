@@ -1,4 +1,4 @@
-Welcome to the windhan wiki!
+
 # 1.
 这是把以前的一些代码:[springmvc简单学习](http://blog.51cto.com/hanchaohan/1148050),转为maven后,放到github上，这样大家就不用在51cto上下载了。
 可以直接在https://github.com/windhan2100/windhan 看到源码了。
